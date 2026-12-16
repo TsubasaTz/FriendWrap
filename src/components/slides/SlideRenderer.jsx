@@ -295,7 +295,7 @@ export default function SlideRenderer({ slide, theme, metadata, exportMode = fal
     case 'outro':
       content = (
         <>
-          <p className="eyebrow">Every friendship has a story</p>
+          <p className="eyebrow">Cheers to another year with you</p>
           <h1>{slide.title}</h1>
           <p className="lead">{slide.message}</p>
           {slide.sender && <p className="letter-signature">With love, {slide.sender}</p>}
