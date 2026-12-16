@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "metadata": {
+    "recipient": "Alex",
+    "creator": "Jamie",
+    "year": 2026,
+    "title": "Alex's 2026 Wrapped",
+    "description": "A year worth remembering."
+  },
+  "theme": {
+    "primary": "#A855F7",
+    "secondary": "#FFC2DB",
+    "accent": "#FF79B8",
+    "background": "#24134D",
+    "text": "#FFFFFF",
+    "fontFamily": "Trebuchet MS",
+    "animationStyle": "energetic"
+  },
+  "settings": {
+    "autoplay": false,
+    "slideDuration": 6000,
+    "showProgressBar": true,
+    "enableConfetti": true
+  },
+  "slides": [
+    {
+      "id": "slide-001",
+      "type": "intro",
+      "title": "Alex's 2026 Wrapped",
+      "subtitle": "Your year in chaos, but make it iconic."
+    },
+    {
+      "id": "slide-002",
+      "type": "statistic",
+      "title": "Messages Sent",
+      "value": 24892,
+      "unit": "messages",
+      "description": "Certified professional yapper.",
+      "icon": "message"
+    },
+    {
+      "id": "slide-003",
+      "type": "ranking",
+      "title": "Most Used Words",
+      "items": [
+        { "label": "HELP", "value": 827 },
+        { "label": "LMAO", "value": 652 },
+        { "label": "BRO", "value": 421 },
+        { "label": "REAL", "value": 390 }
+      ],
+      "chart": true
+    },
+    {
+      "id": "slide-004",
+      "type": "chart",
+      "title": "Our chats, by season",
+      "chartType": "bar",
+      "data": [
+        { "label": "Winter", "value": 42 },
+        { "label": "Spring", "value": 58 },
+        { "label": "Summer", "value": 71 },
+        { "label": "Fall", "value": 64 }
+      ],
+      "description": "Summer was suspiciously active."
+    },
+    {
+      "id": "slide-005",
+      "type": "memory",
+      "title": "Midnight Snack Run",
+      "caption": "One brave quest for fries became the core memory of the year.",
+      "date": "August 14",
+      "images": [
+        {
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='800'%3E%3Crect width='800' height='800' fill='%23ffc2db'/%3E%3Ccircle cx='400' cy='400' r='230' fill='%23a855f7'/%3E%3Ctext x='400' y='430' text-anchor='middle' font-size='76' fill='white' font-family='Arial'%3EFRIES%3C/text%3E%3C/svg%3E",
+          "alt": "Playful illustrated midnight snack memory"
+        }
+      ]
+    },
+    {
+      "id": "slide-006",
+      "type": "quote",
+      "quote": "We said we'd leave in five minutes.",
+      "attribution": "Alex, approximately every night",
+      "description": "Historically inaccurate. Emotionally correct."
+    },
+    {
+      "id": "slide-007",
+      "type": "award",
+      "title": "Biggest Yapper",
+      "description": "Nobody came close. The chat had no chance.",
+      "icon": "trophy"
+    },
+    {
+      "id": "slide-008",
+      "type": "personality",
+      "title": "The Human Side Quest",
+      "description": "Turns ordinary plans into legendary detours.",
+      "traits": ["Chaos Coordinator", "Snack Archaeologist", "Night Owl", "Excellent Listener"],
+      "icon": "sparkles"
+    },
+    {
+      "id": "slide-009",
+      "type": "timeline",
+      "title": "A Year Together",
+      "events": [
+        { "date": "JAN", "title": "The year began", "description": "We set impossible plans." },
+        {
+          "date": "APR",
+          "title": "The great group project",
+          "description": "Half productivity, twice snacks."
+        },
+        {
+          "date": "AUG",
+          "title": "Midnight adventure",
+          "description": "The fries changed everything."
+        },
+        { "date": "DEC", "title": "One more story", "description": "Already planning the sequel." }
+      ]
+    },
+    {
+      "id": "slide-010",
+      "type": "letter",
+      "title": "Thank You",
+      "message": "Thank you for every late-night conversation, every rescue mission, every terrible joke that somehow became perfect, and every ordinary moment that turned memorable simply because you were there.",
+      "recipient": "Alex",
+      "sender": "Jamie"
+    },
+    {
+      "id": "slide-011",
+      "type": "summary",
+      "title": "Your Friendship Highlights",
+      "highlights": [
+        "24,892 messages",
+        "24,780 memes",
+        "1 legendary snack run",
+        "12 beautiful detours"
+      ]
+    },
+    {
+      "id": "slide-012",
+      "type": "outro",
+      "title": "That's a Wrap!",
+      "message": "Same friends. New stories. See you in 2027.",
+      "sender": "Jamie"
+    }
+  ]
+}

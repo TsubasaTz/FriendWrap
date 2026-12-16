@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "metadata": {
+    "recipient": "Sam",
+    "creator": "Riley",
+    "year": 2026,
+    "title": "Sam & Riley's Love Wrapped",
+    "description": "A year full of little things and big love."
+  },
+  "theme": {
+    "primary": "#D94F83",
+    "secondary": "#FFC2DB",
+    "accent": "#FFE082",
+    "background": "#24134D",
+    "text": "#FFFFFF",
+    "fontFamily": "Trebuchet MS",
+    "animationStyle": "gentle"
+  },
+  "settings": {
+    "autoplay": false,
+    "slideDuration": 6000,
+    "showProgressBar": true,
+    "enableConfetti": true
+  },
+  "slides": [
+    {
+      "id": "love-001",
+      "type": "intro",
+      "title": "Sam & Riley's Love Wrapped",
+      "subtitle": "A year of choosing each other."
+    },
+    {
+      "id": "love-002",
+      "type": "statistic",
+      "title": "Hugs Shared",
+      "value": 730,
+      "unit": "warm hugs",
+      "description": "Some were hello hugs. Most were just because."
+    },
+    {
+      "id": "love-003",
+      "type": "statistic",
+      "title": "Kisses Given",
+      "value": 1248,
+      "unit": "kisses",
+      "description": "And counting."
+    },
+    {
+      "id": "love-004",
+      "type": "statistic",
+      "title": "Conversations Had",
+      "value": 1864,
+      "unit": "conversations",
+      "description": "From important life plans to what snack to get."
+    },
+    {
+      "id": "love-005",
+      "type": "ranking",
+      "title": "Our Most Repeated Plans",
+      "items": [
+        { "label": "Get snacks", "value": 46 },
+        { "label": "One more episode", "value": 32 },
+        { "label": "A little walk", "value": 21 },
+        { "label": "Early night", "value": 4 }
+      ],
+      "chart": true
+    },
+    {
+      "id": "love-006",
+      "type": "chart",
+      "title": "Date nights through the year",
+      "chartType": "bar",
+      "data": [
+        { "label": "Winter", "value": 9 },
+        { "label": "Spring", "value": 13 },
+        { "label": "Summer", "value": 17 },
+        { "label": "Fall", "value": 14 }
+      ],
+      "description": "Every season, a new favorite."
+    },
+    {
+      "id": "love-007",
+      "type": "memory",
+      "title": "The Rainy-Day Picnic",
+      "theme": {
+        "accent": "#e62c5a"
+      },
+      "caption": "The forecast said no. We packed snacks anyway.",
+      "date": "May 18",
+      "images": [
+        {
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='800'%3E%3Crect width='800' height='800' fill='%23ffc2db'/%3E%3Ccircle cx='400' cy='400' r='250' fill='%23d94f83'/%3E%3Cpath d='M260 425 Q400 560 540 425' fill='none' stroke='%23ffe082' stroke-width='28' stroke-linecap='round'/%3E%3Ccircle cx='325' cy='345' r='22' fill='white'/%3E%3Ccircle cx='475' cy='345' r='22' fill='white'/%3E%3C/svg%3E",
+          "alt": "A cheerful illustration of two smiling faces"
+        }
+      ]
+    },
+    {
+      "id": "love-008",
+      "type": "quote",
+      "quote": "I love you more than the little treat I said I wasn't going to get.",
+      "attribution": "Riley, at the checkout",
+      "description": "A bold declaration. A very good treat."
+    },
+    {
+      "id": "love-009",
+      "type": "quote",
+      "quote": "Are you a library book? Because I can't stop checking you out.",
+      "attribution": "Sam's best pickup line",
+      "description": "It worked. Obviously."
+    },
+    {
+      "id": "love-010",
+      "type": "award",
+      "title": "Most Likely to Steal the Hoodie",
+      "description": "The hoodie has accepted its new life as shared property."
+    },
+    {
+      "id": "love-011",
+      "type": "personality",
+      "title": "The Cozy Adventurers",
+      "theme": {
+        "accent": "#e62c5a"
+      },
+      "description": "Equal parts spontaneous plans and staying in together.",
+      "traits": [
+        "Snack enthusiasts",
+        "Soft spot for sunsets",
+        "Excellent cuddlers",
+        "Always a team"
+      ]
+    },
+    {
+      "id": "love-012",
+      "type": "timeline",
+      "title": "Little Moments, Big Year",
+      "events": [
+        {
+          "date": "FEB",
+          "title": "Our first silly tradition",
+          "description": "A tiny ritual became our favorite."
+        },
+        {
+          "date": "MAY",
+          "title": "Rainy-day picnic",
+          "description": "The best plans don't need sunshine."
+        },
+        {
+          "date": "AUG",
+          "title": "The great road trip",
+          "description": "One playlist, many snack stops."
+        },
+        {
+          "date": "DEC",
+          "title": "Another year together",
+          "description": "Already looking forward to the next."
+        }
+      ]
+    },
+    {
+      "id": "love-013",
+      "type": "letter",
+      "title": "To My Favorite Person",
+      "message": "Thank you for making every ordinary day feel a little brighter. I love the way we laugh, the way we show up for each other, and how even doing nothing is my favorite when it's with you. Here's to all the little moments still to come.",
+      "recipient": "Sam",
+      "sender": "Riley"
+    },
+    {
+      "id": "love-014",
+      "type": "summary",
+      "title": "Our Year in Little Things",
+      "highlights": [
+        "730 warm hugs",
+        "1,248 kisses",
+        "1,864 conversations",
+        "46 snack plans",
+        "A rainy-day picnic",
+        "One very successful pickup line"
+      ]
+    },
+    {
+      "id": "love-015",
+      "type": "outro",
+      "title": "Still My Favorite Person",
+      "message": "Here's to more laughs, more little adventures, and more of us.",
+      "sender": "Riley"
+    }
+  ]
+}
